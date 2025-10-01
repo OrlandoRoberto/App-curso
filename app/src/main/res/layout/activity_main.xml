@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:layout_margin="16dp">
+
+    <TextView
+        android:id="@+id/text_view_nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginStart="16dp"
+        android:text="Olá Fabiano/Orlando/Flavio/Marcos"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/text_view_cursos"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_below="@+id/text_view_nome"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:text="O que vamos aprender hoje?"
+        android:layout_marginTop="16dp"/>
+<View
+    android:id="@+id/view_center"
+    android:layout_width="0dp"
+    android:layout_centerHorizontal="true"
+    android:layout_height="0dp"/>
+
+    <ImageView
+        android:layout_toStartOf="@+id/view_center"
+        android:id="@+id/imagem_development"
+        android:layout_width="160dp"
+        android:layout_height="128dp"
+        android:layout_marginTop="16dp"
+        android:layout_below="@+id/text_view_cursos"
+        android:src="@drawable/image_development" />
+
+    <ImageView
+        android:id="@+id/image_design"
+        android:layout_width="160dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/text_view_cursos"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="-32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:src="@drawable/image_design" />
+    <ImageView
+        android:layout_toStartOf="@+id/view_center"
+        android:id="@+id/imagem_development"
+        android:layout_width="160dp"
+        android:layout_height="128dp"
+        android:layout_marginTop="16dp"
+        android:layout_below="@+id/image_design"
+        android:src="@drawable/image_ai" />
+
+    <ImageView
+        android:id="@+id/image_explore"
+        android:layout_width="160dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/image_design"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="-32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:src="@drawable/image_explore" />
+
+    <ImageView
+        android:id="@+id/image_explore"
+        android:layout_width="160dp"
+        android:layout_height="128dp"
+        android:layout_below="@+id/image_design"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="-32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:src="@drawable/image_explore" />
+    <TextView
+        android:id="@+id/text_views_populares"
+        android:layout_margin="16dp"
+        android:layout_alignParentstart="true"
+        android:layout_below="@id/imagem_development"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cursos Populares"/>.
+
+    <TextView
+        android:id="@+id/text_views_todos"
+        android:layout_margin="16dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@id/imagem_development"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ver Todos"/>
+
+    <View
+        android:id="@+id/bac"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_below="@+id/text_views_populares"
+        android:background="@drawable/image_background"
+        android:layout_margin="16dp"
+        />
+
+    <TextView
+        android:layout_marginStart="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/bac"
+        android:layout_alignBottom="@id/bac"
+        android:gravity="center"
+        android:text="Desenvolvimento android" />
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:layout_alignTop="@id/bac"
+        android:layout_alignBottom="@id/bac"
+        android:layout_below="@+id/text_views_todos"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="30dp"
+
+
+        />
+</RelativeLayout>
